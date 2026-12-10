@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MAWJOUD.tn — Trouvez les produits disponibles dans les commerces tunisiens.">
+  <title>MAWJOUD.tn — Le bon produit, le bon commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Démo universitaire · Catalogue de démonstration — stocks fictifs</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="MAWJOUD accueil"><span class="brand-mark">M</span><span>MAWJOUD<span class="brand-dot">.tn</span><small>Le bon produit, le bon commerce.</small></span></a>
+    <nav class="desktop-nav">
+      <a href="#explorer">Explorer</a><a href="#comment">Comment ça marche</a><a href="#commercants">Commerçants</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="openRequests" title="Mes demandes" aria-label="Mes demandes">♡ <span id="requestCount" class="tiny-count">0</span></button>
+      <button class="btn btn-outline" id="sellerLogin">Espace commerçant</button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✦</span> LA RECHERCHE LOCALE, ENFIN PLUS SIMPLE</div>
+        <h1>Ce que tu cherches.<br><span>On le trouve.</span></h1>
+        <p class="hero-lead">Découvre les produits proposés par les commerces tunisiens, compare les prix et trouve où acheter près de chez toi.</p>
+        <div class="hero-search" id="heroSearch">
+          <span class="search-symbol">⌕</span>
+          <input id="searchInput" type="search" placeholder="Ex. : écouteurs Bluetooth à moins de 100 DT…" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn">Rechercher <span>→</span></button>
+        </div>
+        <div class="search-hints"><span>Suggestions :</span><button class="hint" data-query="écouteurs bluetooth">Écouteurs Bluetooth</button><button class="hint" data-query="ordinateur portable">Ordinateur portable</button><button class="hint" data-query="sac à dos">Sac à dos</button></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>🛍️</i><i>🏪</i><i>📍</i></div><span><b>Une seule recherche.</b> Plusieurs commerces à découvrir.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="floating-card card-top"><span class="float-icon">📍</span><span><b>Près de vous</b><small>Commerces locaux</small></span><span class="green-dot"></span></div>
+        <div class="phone">
+          <div class="phone-top"><span>9:41</span><span>●●●  ▰</span></div>
+          <div class="phone-brand"><span class="brand-mark mini">M</span><b>MAWJOUD</b></div>
+          <div class="phone-search">⌕ &nbsp; Casque Bluetooth</div>
+          <div class="phone-label">Résultats près de vous</div>
+          <div class="phone-product"><div class="product-emoji purple">🎧</div><div><b>Casque sans fil</b><small>Audio Store · Ariana</small><strong>89 DT</strong></div><span class="available">Disponible</span></div>
+          <div class="phone-product"><div class="product-emoji peach">🎧</div><div><b>Écouteurs Pro</b><small>Tech Corner · Tunis</small><strong>69 DT</strong></div><span class="available">Disponible</span></div>
+          <div class="phone-more">Voir les 8 résultats →</div>
+        </div>
+        <div class="floating-card card-bottom"><span class="check-icon">✓</span><span><b>Disponibilité indiquée</b><small>Dernière mise à jour affichée</small></span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="trust-icon">⌖</span><span><b>Recherche locale</b><small>Par ville et région</small></span></div>
+      <div><span class="trust-icon">↗</span><span><b>Comparaison facile</b><small>Prix et boutiques</small></span></div>
+      <div><span class="trust-icon">✦</span><span><b>Assistant intelligent</b><small>Recherche en langage naturel</small></span></div>
+      <div><span class="trust-icon">♡</span><span><b>Commerce local</b><small>Découvrir les boutiques</small></span></div>
+    </section>
+
+    <section class="section explore-section" id="explorer">
+      <div class="section-heading">
+        <div><div class="eyebrow">TROUVE TON BONHEUR</div><h2>Explorer les produits</h2><p>Des idées, des nouveautés et des offres proposées par nos commerces partenaires.</p></div>
+        <span class="demo-label">Catalogue de démonstration</span>
+      </div>
+      <div class="filter-bar">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category active" data-category="Tous">Tout</button><button class="category" data-category="Électronique">Électronique</button><button class="category" data-category="Mode">Mode</button><button class="category" data-category="Maison">Maison</button><button class="category" data-category="Sport">Sport</button>
+        </div>
+        <div class="filters">
+          <select id="cityFilter" aria-label="Filtrer par ville"><option value="">Toutes les villes</option><option>Tunis</option><option>Ariana</option><option>Sousse</option><option>Sfax</option><option>Ben Arous</option></select>
+          <select id="sortFilter" aria-label="Trier les produits"><option value="recommended">Recommandés</option><option value="priceAsc">Prix croissant</option><option value="priceDesc">Prix décroissant</option></select>
+        </div>
+      </div>
+      <div class="results-meta"><span id="resultsCount">12 produits</span><span>Prix en DT · Adresses indicatives de démonstration</span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>Aucun produit trouvé</h3><p>Essaie une autre recherche ou crée une demande pour que les commerçants puissent te répondre.</p><button class="btn btn-primary" id="emptyRequest">Créer une demande</button></div>
+    </section>
+
+    <section class="request-banner">
+      <div class="request-illustration">🔎<span>✦</span></div>
+      <div><div class="eyebrow light">TU NE TROUVES PAS TON PRODUIT ?</div><h2>Demande-le. On transmet ta recherche.</h2><p>Décris ce que tu cherches et les commerçants partenaires pourront te proposer leurs produits.</p></div>
+      <button class="btn btn-white" id="openRequest">Créer une demande <span>→</span></button>
+    </section>
+
+    <section class="section how-section" id="comment">
+      <div class="section-heading centered"><div class="eyebrow">SIMPLE COMME BONJOUR</div><h2>Comment ça marche ?</h2><p>Trois étapes pour passer de l'idée à la bonne boutique.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Décris ton besoin</h3><p>Écris le produit recherché, ton budget et la ville qui t'intéresse.</p></article>
+        <article class="step"><div class="step-number">02</div><div class="step-icon">✦</div><h3>Compare les résultats</h3><p>Découvre les produits, les prix et les informations des commerces.</p></article>
+        <article class="step"><div class="step-number">03</div><div class="step-icon">↗</div><h3>Contacte le commerce</h3><p>Choisis une boutique et confirme directement la disponibilité avec elle.</p></article>
+      </div>
+    </section>
+
+    <section class="ai-section">
+      <div class="ai-copy"><div class="eyebrow light">MAWJOUD INTELLIGENCE</div><h2>Parle naturellement.<br><span>Recherche intelligemment.</span></h2><p>Pas besoin de connaître le nom exact du produit. Explique ton besoin comme à un conseiller.</p><ul><li>Compréhension de la demande</li><li>Repérage du budget et de la catégorie</li><li>Suggestions adaptées au catalogue</li></ul></div>
+      <div class="ai-demo"><div class="ai-window"><div class="ai-window-head"><span class="ai-orb">✦</span><span><b>Assistant MAWJOUD</b><small>Assistant de démonstration</small></span><span class="online">En ligne</span></div><div class="chat-body" id="chatBody"><div class="chat-msg bot">Bonjour ! Je peux t'aider à trouver un produit dans notre catalogue. Que recherches-tu ?</div><div class="chat-msg user">Je cherche un casque pour écouter de la musique, budget 100 DT maximum à Ariana.</div><div class="chat-msg bot">J'ai compris : 🎧 audio · budget ≤ 100 DT · 📍 Ariana. Je vais filtrer le catalogue pour toi.</div></div><div class="chat-input"><input id="assistantInput" placeholder="Écris ta recherche…"><button id="assistantSend" aria-label="Envoyer">↑</button></div></div><p class="ai-note">Simulation locale pour le projet scolaire — aucune API IA externe n'est connectée.</p></div>
+    </section>
+
+    <section class="section seller-section" id="commercants">
+      <div class="seller-card"><div><div class="eyebrow">VOUS ÊTES COMMERÇANT ?</div><h2>Faites découvrir vos produits.</h2><p>Présentez votre catalogue, actualisez vos stocks et améliorez votre visibilité auprès des consommateurs de votre région.</p><button class="btn btn-primary" id="sellerCta">Découvrir l'espace commerçant →</button></div><div class="seller-art"><div class="shop-window"><span>MA BOUTIQUE</span><div>🛍️</div><b>Vos produits<br>à portée de clic.</b><small>Gérez votre catalogue facilement</small></div><div class="seller-spark">✦</div></div></div>
+    </section>
+
+    <section class="section values-section"><div class="value-item"><span>🇹🇳</span><b>Pensé pour la Tunisie</b><small>Des commerces et des villes tunisiennes.</small></div><div class="value-item"><span>🤝</span><b>Proche des commerçants</b><small>Un outil de visibilité pour les boutiques.</small></div><div class="value-item"><span>🔐</span><b>Transparence</b><small>Les stocks de cette démo sont fictifs.</small></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>MAWJOUD<span class="brand-dot">.tn</span><small>Le bon produit, le bon commerce.</small></span></a><div class="footer-links"><a href="#explorer">Explorer</a><a href="#comment">Fonctionnement</a><a href="#commercants">Commerçants</a></div><p>© 2026 MAWJOUD.tn · Prototype réalisé dans le cadre d'un projet universitaire.</p></footer>
+
+  <!-- Product details -->
+  <div class="modal-backdrop" id="productModal"><div class="modal product-modal"><button class="modal-close" data-close>×</button><div id="productDetails"></div></div></div>
+  <!-- Request form -->
+  <div class="modal-backdrop" id="requestModal"><div class="modal"><button class="modal-close" data-close>×</button><div class="modal-eyebrow">MAWJOUD REQUEST</div><h2>Quel produit recherches-tu ?</h2><p class="modal-intro">Ta demande sera enregistrée dans cette démonstration.</p><form id="requestForm"><label>Produit recherché<input name="product" required placeholder="Ex. : Nike Air Max, pointure 43"></label><div class="form-row"><label>Budget maximum (DT)<input name="budget" type="number" min="1" placeholder="250"></label><label>Ville<select name="city" required><option value="">Choisir une ville</option><option>Tunis</option><option>Ariana</option><option>Sousse</option><option>Sfax</option><option>Ben Arous</option></select></label></div><label>Précisions (facultatif)<textarea name="details" rows="3" placeholder="Taille, couleur, modèle…"></textarea></label><button class="btn btn-primary full-btn" type="submit">Envoyer ma demande →</button></form><div class="form-success hidden" id="requestSuccess">✓ Ta demande a bien été enregistrée dans la démo.</div></div></div>
+  <!-- Seller dashboard -->
+  <div class="modal-backdrop" id="sellerModal"><div class="modal seller-modal"><button class="modal-close" data-close>×</button><div class="modal-eyebrow">ESPACE PARTENAIRE</div><h2>Bienvenue dans ton espace commerçant</h2><p class="modal-intro">Ajoute des produits au catalogue de démonstration et teste l'assistant marketing.</p><div class="dashboard-stats"><div><b id="sellerProductCount">6</b><small>Produits catalogue</small></div><div><b id="sellerRequestCount">0</b><small>Demandes reçues</small></div><div><b>Démo</b><small>Environnement local</small></div></div><form id="productForm"><h3>Ajouter un produit</h3><div class="form-row"><label>Nom du produit<input name="name" required placeholder="Ex. : Sac à dos urbain"></label><label>Prix (DT)<input name="price" required type="number" min="1" placeholder="89"></label></div><div class="form-row"><label>Catégorie<select name="category"><option>Électronique</option><option>Mode</option><option>Maison</option><option>Sport</option></select></label><label>Ville<select name="city"><option>Tunis</option><option>Ariana</option><option>Sousse</option><option>Sfax</option><option>Ben Arous</option></select></label></div><div class="form-row"><label>Nom de la boutique<input name="shop" required placeholder="Ma boutique"></label><label>Adresse du commerce<input name="address" required placeholder="Rue, quartier, ville"></label><label>Stock<input name="stock" type="number" min="0" value="3"></label></div><button class="btn btn-primary full-btn" type="submit">Ajouter au catalogue</button></form><div class="marketing-box"><h3>✦ Assistant marketing</h3><p>Génère une proposition de description commerciale à partir d'un produit du catalogue.</p><select id="marketingProduct"></select><button class="btn btn-outline full-btn" id="generateMarketing">Générer une description</button><div id="marketingOutput" class="marketing-output hidden"></div></div><div class="dashboard-bottom"><button class="text-btn" id="viewRequests">Voir les demandes MAWJOUD REQUEST</button><button class="text-btn danger" id="resetDemo">Réinitialiser les données de démo</button></div></div></div>
+  <!-- Requests list -->
+  <div class="modal-backdrop" id="requestsModal"><div class="modal"><button class="modal-close" data-close>×</button><div class="modal-eyebrow">MAWJOUD REQUEST</div><h2>Demandes enregistrées</h2><div id="requestsList" class="requests-list"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
